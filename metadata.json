@@ -1,0 +1,5 @@
+{
+  "name": "FinloTax Client Management Dashboard",
+  "description": "A responsive client management dashboard for a financial services company, built with React and Tailwind CSS. It features a sidebar navigation, a tabbed interface for client details (personal info, invoices, documents, notifications), a client list with search functionality, and a reports page with data visualization.",
+  "requestFramePermissions": []
+}
